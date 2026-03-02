@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Clinique Dentaire L'Élysée | Excellence & Esthétique</title>
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <link href="https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'royal-blue': '#0f172a',
+                        'gold-accent': '#c5a059',
+                        'soft-gray': '#f8f9fa',
+                    },
+                    fontFamily: {
+                        sans: ['Lato', 'sans-serif'],
+                        serif: ['Playfair Display', 'serif'],
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        /* Styles personnalisés pour l'effet "Premium" */
+        body {
+            scroll-behavior: smooth;
+        }
+        .text-gold-gradient {
+            background: linear-gradient(to right, #c5a059, #e6c88b, #c5a059);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .hero-bg {
+            /* Image de fond libre de droits (Unsplash) - Ambiance propre et lumineuse */
+            background-image: linear-gradient(rgba(15, 23, 42, 0.7), rgba(15, 23, 42, 0.4)), url('https://images.unsplash.com/photo-1606811841689-230391b42972?q=80&w=2070&auto=format&fit=crop');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed; /* Effet Parallaxe luxueux */
+        }
+        .card-hover {
+            transition: all 0.4s ease;
+        }
+        .card-hover:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 20px 40px -5px rgba(0, 0, 0, 0.1);
+        }
+    </style>
+</head>
+<body class="bg-white text-gray-800 antialiased">
+
+    <nav class="fixed w-full z-50 bg-white/95 backdrop-blur-md shadow-sm transition-all duration-300" id="navbar">
+        <div class="max-w-7xl mx-auto px-6 lg:px-8">
+            <div class="flex justify-between h-24 items-center">
+                <div class="flex-shrink-0 flex items-center">
+                    <span class="font-serif text-3xl text-royal-blue font-bold tracking-wide">L'ÉLYSÉE<span class="text-gold-accent">.</span></span>
+                </div>
+                
+                <div class="hidden md:flex space-x-12 items-center">
+                    <a href="#expertise" class="text-sm uppercase tracking-widest text-gray-600 hover:text-gold-accent transition">Expertise</a>
+                    <a href="#services" class="text-sm uppercase tracking-widest text-gray-600 hover:text-gold-accent transition">Soins</a>
+                    <a href="#technologie" class="text-sm uppercase tracking-widest text-gray-600 hover:text-gold-accent transition">Technologie</a>
+                    <a href="#contact" class="px-8 py-3 bg-royal-blue text-white font-serif text-sm tracking-wide hover:bg-gold-accent transition duration-300 shadow-lg">Prendre Rendez-vous</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <header class="hero-bg h-screen flex items-center justify-center text-center px-6">
+        <div class="max-w-4xl mx-auto text-white" style="opacity: 0; animation: fadeIn 1.5s forwards;">
+            <p class="text-gold-accent uppercase tracking-[0.3em] text-sm mb-4 font-bold">Cabinet Dentaire de Prestige</p>
+            <h1 class="font-serif text-5xl md:text-7xl mb-8 leading-tight">L'art de sublimer <br>votre <span class="text-gold-gradient">sourire</span>.</h1>
+            <p class="text-lg md:text-xl text-gray-200 mb-10 font-light max-w-2xl mx-auto">
+                Alliant haute technologie et savoir-faire d'exception pour une expérience dentaire sans compromis.
+            </p>
+            <div class="flex flex-col md:flex-row gap-4 justify-center">
+                <a href="#contact" class="px-10 py-4 bg-gold-accent text-white font-serif text-lg hover:bg-white hover:text-royal-blue transition duration-300 shadow-2xl">Consultation Privée</a>
+                <a href="#services" class="px-10 py-4 border border-white text-white font-serif text-lg hover:bg-white hover:text-royal-blue transition duration-300">Nos Services</a>
+            </div>
+        </div>
+    </header>
+
+    <section id="expertise" class="py-24 bg-white">
+        <div class="max-w-7xl mx-auto px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-16 items-center">
+                <div>
+                    <h2 class="font-serif text-4xl text-royal-blue mb-6">Une approche <span class="italic text-gold-accent">sur-mesure</span>.</h2>
+                    <p class="text-gray-600 leading-relaxed mb-6 font-light text-lg">
+                        Votre sourire est votre signature. À la clinique L'Élysée, nous ne soignons pas simplement des dents ; nous restaurons la confiance et l'harmonie du visage.
+                    </p>
+                    <p class="text-gray-600 leading-relaxed font-light text-lg">
+                        Dans un cadre apaisant et confidentiel, notre équipe utilise les dernières avancées mondiales pour garantir des soins indolores et des résultats esthétiques naturels.
+                    </p>
+                    <div class="mt-8">
+                        <div class="flex items-center space-x-4 mb-4">
+                            <div class="w-12 h-px bg-gold-accent"></div>
+                            <span class="text-royal-blue font-serif italic">Dr. Jean-Marc Valmont, Fondateur</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="relative">
+                    <img src="https://images.unsplash.com/photo-1629909613654-28e377c37b09?q=80&w=2068&auto=format&fit=crop" alt="Cabinet luxe" class="shadow-2xl grayscale hover:grayscale-0 transition duration-700 ease-in-out">
+                    <div class="absolute -bottom-6 -left-6 bg-royal-blue text-white p-8 shadow-xl hidden md:block">
+                        <p class="font-serif text-3xl text-gold-accent">15+</p>
+                        <p class="text-sm uppercase tracking-widest mt-2">Années d'excellence</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="services" class="py-24 bg-soft-gray">
+        <div class="max-w-7xl mx-auto px-6 lg:px-8">
+            <div class="text-center mb-20">
+                <span class="text-gold-accent uppercase tracking-widest text-sm font-bold">Notre Expertise</span>
+                <h2 class="font-serif text-4xl text-royal-blue mt-3">Soins d'Excellence</h2>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-10">
+                <div class="bg-white p-10 shadow-sm border-t-2 border-transparent hover:border-gold-accent card-hover group cursor-pointer">
+                    <div class="mb-6 text-gold-accent">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-10 w-10" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1" d="M14.828 14.828a4 4 0 01-5.656 0M9 10h.01M15 10h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
+                        </svg>
+                    </div>
+                    <h3 class="font-serif text-2xl text-royal-blue mb-4 group-hover:text-gold-accent transition">Esthétique Dentaire</h3>
+                    <p class="text-gray-500 font-light leading-relaxed">
+                        Facettes céramiques, blanchiment au laser et design du sourire numérique pour un résultat éblouissant de naturel.
+                    </p>
+                </div>
+
+                <div class="bg-white p-10 shadow-sm border-t-2 border-transparent hover:border-gold-accent card-hover group cursor-pointer">
+                    <div class="mb-6 text-gold-accent">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-10 w-10" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1" d="M19.428 15.428a2 2 0 00-1.022-.547l-2.384-.477a6 6 0 00-3.86.517l-.318.158a6 6 0 01-3.86.517L6.05 15.21a2 2 0 00-1.806.547M8 4h8l-1 1v5.172a2 2 0 00.586 1.414l5 5c1.26 1.26.367 3.414-1.415 3.414H4.828c-1.782 0-2.674-2.154-1.414-3.414l5-5A2 2 0 009 10.172V5L8 4z" />
+                        </svg>
+                    </div>
+                    <h3 class="font-serif text-2xl text-royal-blue mb-4 group-hover:text-gold-accent transition">Implantologie</h3>
+                    <p class="text-gray-500 font-light leading-relaxed">
+                        Remplacement dentaire de haute précision avec matériaux biocompatibles. Chirurgie guidée par ordinateur.
+                    </p>
+                </div>
+
+                <div class="bg-white p-10 shadow-sm border-t-2 border-transparent hover:border-gold-accent card-hover group cursor-pointer">
+                    <div class="mb-6 text-gold-accent">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-10 w-10" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" />
+                        </svg>
+                    </div>
+                    <h3 class="font-serif text-2xl text-royal-blue mb-4 group-hover:text-gold-accent transition">Orthodontie Invisible</h3>
+                    <p class="text-gray-500 font-light leading-relaxed">
+                        Alignement parfait grâce aux gouttières transparentes Invisalign. Discrétion absolue pour les adultes exigeants.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="py-24 bg-royal-blue text-white relative overflow-hidden">
+        <div class="absolute top-0 right-0 -mr-20 -mt-20 w-96 h-96 rounded-full border border-white/10"></div>
+        
+        <div class="max-w-4xl mx-auto text-center px-6 relative z-10">
+            <h2 class="font-serif text-4xl md:text-5xl mb-8">Prêt à révéler votre meilleur profil ?</h2>
+            <p class="text-gray-300 text-lg font-light mb-10">
+                Nous acceptons actuellement de nouveaux patients sur recommandation ou dossier. Contactez notre conciergerie.
+            </p>
+            <div class="flex flex-col md:flex-row justify-center items-center gap-8">
+                <div class="text-center">
+                    <p class="text-gold-accent uppercase text-xs tracking-widest mb-2">Téléphone Privé</p>
+                    <p class="font-serif text-2xl">01 45 88 99 00</p>
+                </div>
+                <div class="h-12 w-px bg-white/20 hidden md:block"></div>
+                <div class="text-center">
+                    <p class="text-gold-accent uppercase text-xs tracking-widest mb-2">Adresse</p>
+                    <p class="font-serif text-xl">8ème Arrondissement, Paris</p>
+                </div>
+            </div>
+            <button class="mt-12 px-12 py-5 bg-gold-accent text-royal-blue font-bold tracking-widest uppercase hover:bg-white transition duration-300">
+                Demander un rappel
+            </button>
+        </div>
+    </section>
+
+    <footer class="bg-white border-t border-gray-100 pt-16 pb-8">
+        <div class="max-w-7xl mx-auto px-6 flex flex-col md:flex-row justify-between items-center">
+            <div class="mb-6 md:mb-0">
+                <span class="font-serif text-2xl text-royal-blue font-bold">L'ÉLYSÉE<span class="text-gold-accent">.</span></span>
+            </div>
+            <div class="text-gray-400 text-sm font-light">
+                &copy; 2024 Clinique Dentaire L'Élysée. Tous droits réservés. <span class="mx-2">|</span> Mentions Légales
+            </div>
+        </div>
+    </footer>
+
+    <style>
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+    </style>
+</body>
+</html>
